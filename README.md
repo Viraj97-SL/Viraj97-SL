@@ -11,7 +11,7 @@
 </h1>
 
 <h3 align="center">
-  Data Scientist · AI / ML Engineer · Building intelligent systems for the real world
+  AI Engineer · Agentic Systems · LLM Applications · MLOps
 </h3>
 
 <p align="center">
@@ -33,14 +33,12 @@
 
 ## 🧭 About Me
 
-I'm a **Data Scientist** with an **MSc in Data Science (UK)**, transitioning from a 5+ year background in **Supply Chain Planning & Logistics** into **AI/ML and software engineering**.
+I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshire, UK)**, specialising in building **production-grade agentic AI systems** — from multi-agent LangGraph pipelines to full-stack LLM applications.
 
-That cross-domain experience shapes how I build: I treat ML systems the way I once treated supply chains — as **end-to-end pipelines** with bottlenecks, SLAs, drift, and feedback loops, not just notebooks.
-
-- 🏗️ Currently building **production-grade agentic AI systems** with LangGraph, MLflow, Airflow, FastAPI, and Docker
-- 🔍 Focus areas: **Agentic AI · MLOps · LLM-powered applications · Forecasting & optimization**
-- 🌱 Actively learning: distributed training, evaluation frameworks for LLM agents, vector-DB internals
-- 🎯 Open to: **Data Scientist · ML Engineer · AI Engineer** roles in the UK
+- 🏗️ Currently building: **multi-agent orchestration systems**, RAG pipelines, LLM-powered applications, and MLOps infrastructure with LangGraph, FastAPI, MongoDB, and Docker
+- 🔍 Focus areas: **Agentic AI · Multi-Agent Systems · RAG & Semantic Caching · LLM Evaluation · MLOps**
+- 🌱 Actively learning: distributed training, LLM evaluation frameworks, agent memory architectures, vector-DB internals
+- 🟢 Open to: **AI Engineer · ML Engineer · LLM/Agentic Systems Engineer** roles in the UK
 
 ---
 
@@ -56,43 +54,74 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
 </p>
 
+**Agentic AI & LLMs**
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-6B21A8?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Multi--Agent%20Systems-0F766E?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Semantic%20Caching-0891B2?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vector%20Databases-7C3AED?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Anthropic-D4A27F?style=flat-square&logo=anthropic&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
+</p>
+
 **ML / DL / Data**
 <p>
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
   <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/XGBoost-EB6B23?style=flat-square&logo=xgboost&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white"/>
-</p>
-
-**LLM / Agents**
-<p>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Anthropic-D4A27F?style=flat-square&logo=anthropic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black"/>
 </p>
 
 **MLOps & Infrastructure**
 <p>
   <img src="https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white"/>
   <img src="https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangSmith-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white"/>
 </p>
 
-**Tools**
+**Cloud & Tools**
 <p>
+  <img src="https://img.shields.io/badge/Azure%20AI-0078D4?style=flat-square&logo=microsoftazure&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS%20Bedrock-FF9900?style=flat-square&logo=amazonaws&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white"/>
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
 </p>
+
+---
+
+<!-- ========================= CERTIFICATIONS ============================= -->
+
+## 🏅 Certifications
+
+| Certificate | Issuer | Year |
+|---|---|---|
+| Deep Research with LangGraph | LangChain | 2026 |
+| Deep Agents | LangChain | 2026 |
+| Introduction to LangGraph | LangChain | 2026 |
+| Agent Memory: Building Memory-Aware Agents | DeepLearning.AI | 2026 |
+| Semantic Caching for AI Agents | DeepLearning.AI | 2026 |
+| Orchestrating Workflows for GenAI Applications | DeepLearning.AI | 2026 |
+| AI Agents in LangGraph | DeepLearning.AI | 2026 |
+| Mathematics for Data Science | 365 Data Science | 2025 |
+| Introduction to Data and Data Science | 365 Data Science | 2025 |
+| Microsoft Azure AI Fundamentals (AI-900) | Microsoft | 2025 |
 
 ---
 
@@ -100,10 +129,10 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 ## 🌟 Flagship Projects
 
-> The work I'm proudest of — production-grade systems that span data, ML, and full-stack engineering.
+> The work I'm proudest of — production-grade systems spanning agentic AI, full-stack engineering, and applied ML.
 
 ### 🏗️ MarketForge AI — *Career-intelligence platform for the UK job market*
-> A multi-service AI system: 9 LangGraph agents, ML drift monitoring (MLflow), Airflow pipelines, GDPR-compliant CV parsing, and a TypeScript frontend.
+> A multi-service AI system: 9 LangGraph agents, ML drift monitoring (MLflow), Airflow ETL pipelines, GDPR-compliant CV parsing, and a TypeScript/React frontend — built end-to-end as a production platform.
 
 | Service | Repo | Stack |
 |---|---|---|
@@ -111,16 +140,20 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 | ⚙️ FastAPI backend & worker | [`marketforge-backend`](https://github.com/Viraj97-SL/marketforge-backend) | FastAPI · APScheduler · PostgreSQL · Redis · Docker |
 | 🎨 Frontend | [`marketforge-frontend`](https://github.com/Viraj97-SL/marketforge-frontend) | TypeScript · React |
 
+### 👻 Phantom Trade — *Disinformation detection for commodity markets*
+> **MongoDB Agentic Evolution Hackathon — London, May 2026.** Fake signals move real markets. Phantom Trade is a dual-pipeline autonomous agent system that detects fabricated supply-chain headlines *before* they reach risk models — combining a 5-scorer ML forensics engine (TF-IDF, spread velocity, linguistic anomaly, source credibility, template matching), multi-source news aggregation (GDELT, NewsAPI, RSS, X API v2, Reddit, Wayback CDX), and adversarial LLM debate (MAD-Sherlock: PRO-AUTHENTIC vs PRO-FABRICATED agents). A LangGraph Oracle (PLAN→ACT→OBSERVE→REACT) then generates bi-temporal commodity risk theses for 4 materials, with a 3-layer MongoDB memory system (short-term TTL, long-term Voyage AI vectors, reasoning bank) enabling agents to self-improve across runs.
+> 🔗 [`Phantom-Trade`](https://github.com/Viraj97-SL/Phantom-Trade)
+
 ### 🕵️ JobFinder — *Autonomous multi-agent job-hunting pipeline*
-> Discovers, evaluates, and prepares **personalised applications** for Data Science, AI Engineering, and ML Engineering roles across the UK.
+> Discovers, evaluates, and prepares **personalised applications** for AI Engineering, ML Engineering, and Data Science roles across the UK — autonomously, end to end.
 > 🔗 [`JobFinder`](https://github.com/Viraj97-SL/JobFinder)
 
 ### 🏏 CricOracle 2026 — *T20 World Cup prediction platform*
-> Match outcomes, score forecasts, and squad optimisation using **ensemble ML, LSTM, and genetic algorithms**.
+> Match outcomes, score forecasts, and squad optimisation using **ensemble ML, LSTM, and genetic algorithms** — ~72% match-outcome accuracy.
 > 🔗 [`CricOracle2026`](https://github.com/Viraj97-SL/CricOracle2026)
 
 ### 📰 AI News Analyzer — *Autonomous research & content agent*
-> Gathers news and research papers, evaluates and analyses them, and produces emails / LinkedIn articles with **AI-generated images**.
+> Multi-agent pipeline that gathers news and research papers, evaluates relevance, synthesises analysis, and auto-generates email digests or LinkedIn posts with **AI-generated images**.
 > 🔗 [`AI-News-Analyzer`](https://github.com/Viraj97-SL/AI-News-Analyzer)
 
 ---
@@ -134,13 +167,13 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [AI-News-Analyzer](https://github.com/Viraj97-SL/AI-News-Analyzer) | News + research aggregation agent producing email & LinkedIn content |
-| [JobFinder](https://github.com/Viraj97-SL/JobFinder) | Multi-agent autonomous job-hunting pipeline for the UK market |
-| [Reposentinel](https://github.com/Viraj97-SL/Reposentinel) | Automated agents for managing AI/ML repository content |
-| [apparel-agent-backend](https://github.com/Viraj97-SL/apparel-agent-backend) | Backend for an agentic AI clothing-store chatbot |
-| [Multi-Agent-Apparel-Chatbot](https://github.com/Viraj97-SL/Multi-Agent-Apparel-Chatbot) | Multi-agent chatbot for retail/apparel use cases |
-| [VisionAId](https://github.com/Viraj97-SL/VisionAId) | AI agent for vision-based assistance |
-| [Sath-Chakra-AI](https://github.com/Viraj97-SL/Sath-Chakra-AI) | AI life-balance analyser using the *Wheel of Life* framework |
+| [AI-News-Analyzer](https://github.com/Viraj97-SL/AI-News-Analyzer) | Multi-agent pipeline that scrapes news & research papers, evaluates relevance, synthesises analysis, and auto-generates email digests or LinkedIn posts with AI-generated images |
+| [JobFinder](https://github.com/Viraj97-SL/JobFinder) | Autonomous 5-agent pipeline that discovers UK job postings, scores role-fit against a CV, filters by salary/location, and drafts tailored cover letters — fully hands-off |
+| [Reposentinel](https://github.com/Viraj97-SL/Reposentinel) | LLM-powered agents that audit AI/ML repositories, auto-generate missing READMEs, update changelogs, and flag stale documentation |
+| [apparel-agent-backend](https://github.com/Viraj97-SL/apparel-agent-backend) | FastAPI backend powering a multi-turn agentic chatbot for a clothing store — handles product search, personalised recommendations, and order queries |
+| [Multi-Agent-Apparel-Chatbot](https://github.com/Viraj97-SL/Multi-Agent-Apparel-Chatbot) | Orchestrated multi-agent retail chatbot with specialist sub-agents for product discovery, size guidance, and checkout support |
+| [VisionAId](https://github.com/Viraj97-SL/VisionAId) | Computer-vision AI agent that interprets visual input and provides real-time contextual assistance — built with OpenCV and LLM integration |
+| [Sath-Chakra-AI](https://github.com/Viraj97-SL/Sath-Chakra-AI) | Conversational AI life coach built on the Wheel of Life framework — scores 7 life domains and generates personalised growth plans |
 
 </details>
 
@@ -149,9 +182,9 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [marketforge-ai](https://github.com/Viraj97-SL/marketforge-ai) | LangGraph agents, MLflow drift monitoring, Airflow pipelines |
-| [marketforge-backend](https://github.com/Viraj97-SL/marketforge-backend) | Production FastAPI backend & APScheduler worker |
-| [marketforge-frontend](https://github.com/Viraj97-SL/marketforge-frontend) | TypeScript frontend for MarketForge AI |
+| [marketforge-ai](https://github.com/Viraj97-SL/marketforge-ai) | Core intelligence engine: 9 specialised LangGraph agents, ML drift monitoring with MLflow, Airflow ETL pipelines, and GDPR-compliant CV parser for the UK job market |
+| [marketforge-backend](https://github.com/Viraj97-SL/marketforge-backend) | Production FastAPI backend with APScheduler worker, LangGraph pipeline execution, market-data API integrations, Redis caching, PostgreSQL, and Docker deployment |
+| [marketforge-frontend](https://github.com/Viraj97-SL/marketforge-frontend) | TypeScript/React frontend — job market dashboard, CV upload & analysis, role-match scores, and real-time agent status |
 
 </details>
 
@@ -160,13 +193,13 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [CricOracle2026](https://github.com/Viraj97-SL/CricOracle2026) | T20 World Cup predictions — ensemble ML + LSTM + GA |
-| [Kaggle-House-Price-Prediction-Analysis](https://github.com/Viraj97-SL/Kaggle-House-Price-Prediction-Analysis) | Ames housing prices using Ridge, Lasso, and XGBoost |
-| [Predicting-Loan-Payback-Tabular-Playground-Series---Kaggle](https://github.com/Viraj97-SL/Predicting-Loan-Payback-Tabular-Playground-Series---Kaggle) | Kaggle Playground S5 E11 — loan repayment probability |
-| [Titanic_DataSet_Analysis-and-Predictions-using-ML](https://github.com/Viraj97-SL/Titanic_DataSet_Analysis-and-Predictions-using-ML) | Classic Titanic survival prediction |
-| [IMDB-Multimodal-Analyse-with-Keras](https://github.com/Viraj97-SL/IMDB-Multimodal-Analyse-with-Keras) | Multimodal sentiment analysis on IMDB |
-| [Data-Mining-Analysis-of-Air-quality-with-Linear-Regression-and-Decision-Tree](https://github.com/Viraj97-SL/Data-Mining-Analysis-of-Air-quality-with-Linear-Regression-and-Decision-Tree) | Regression-based air-quality analysis |
-| [Machine-learning-Assignment01](https://github.com/Viraj97-SL/Machine-learning-Assignment01) | Heart-disease prediction with decision trees |
+| [CricOracle2026](https://github.com/Viraj97-SL/CricOracle2026) | T20 World Cup 2026 AI prediction platform — ensemble ML + LSTM for score forecasting, genetic algorithm squad optimisation, ~72% match-outcome accuracy |
+| [Kaggle-House-Price-Prediction-Analysis](https://github.com/Viraj97-SL/Kaggle-House-Price-Prediction-Analysis) | End-to-end regression on Ames housing dataset — feature engineering, Ridge/Lasso/XGBoost comparison, RMSE optimisation |
+| [Predicting-Loan-Payback-Tabular-Playground-Series---Kaggle](https://github.com/Viraj97-SL/Predicting-Loan-Payback-Tabular-Playground-Series---Kaggle) | Kaggle Playground S5 E11 — binary classification for loan repayment probability; gradient boosting + feature selection pipeline |
+| [Titanic_DataSet_Analysis-and-Predictions-using-ML](https://github.com/Viraj97-SL/Titanic_DataSet_Analysis-and-Predictions-using-ML) | Classic survival prediction with thorough EDA, feature engineering, and benchmarking across Logistic Regression, Random Forest, and SVM |
+| [IMDB-Multimodal-Analyse-with-Keras](https://github.com/Viraj97-SL/IMDB-Multimodal-Analyse-with-Keras) | Multimodal sentiment analysis combining text (LSTM) and metadata features using Keras functional API |
+| [Data-Mining-Analysis-of-Air-quality-with-Linear-Regression-and-Decision-Tree](https://github.com/Viraj97-SL/Data-Mining-Analysis-of-Air-quality-with-Linear-Regression-and-Decision-Tree) | Air quality regression study applying Linear Regression and Decision Tree with cross-validation and feature importance analysis |
+| [Machine-learning-Assignment01](https://github.com/Viraj97-SL/Machine-learning-Assignment01) | Heart disease prediction using Decision Tree classification with hyperparameter tuning and ROC/AUC evaluation |
 
 </details>
 
@@ -175,7 +208,7 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [Research-Early-prediction-of-Alzheimer-s](https://github.com/Viraj97-SL/Research-Early-prediction-of-Alzheimer-s) | Early prediction of Alzheimer's disease — applied ML research |
+| [Research-Early-prediction-of-Alzheimer-s](https://github.com/Viraj97-SL/Research-Early-prediction-of-Alzheimer-s) | Applied ML research: comparative study of classification models for early Alzheimer's detection from clinical tabular data |
 
 </details>
 
@@ -184,8 +217,8 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [Clustering-and-Fitting---MSc-in-DS-23081013](https://github.com/Viraj97-SL/Clustering-and-Fitting---MSc-in-DS-23081013) | Clustering and curve-fitting assignment |
-| [Msc-in-DS-Applied-data-science-](https://github.com/Viraj97-SL/Msc-in-DS-Applied-data-science-) | Applied data science coursework |
+| [Clustering-and-Fitting---MSc-in-DS-23081013](https://github.com/Viraj97-SL/Clustering-and-Fitting---MSc-in-DS-23081013) | MSc assignment: K-Means and hierarchical clustering + curve-fitting analysis on real-world datasets |
+| [Msc-in-DS-Applied-data-science-](https://github.com/Viraj97-SL/Msc-in-DS-Applied-data-science-) | Applied data science coursework — end-to-end data analysis, visualisation, and reporting projects |
 
 </details>
 
@@ -194,9 +227,9 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [AI-ML-DS-Learning-Hub](https://github.com/Viraj97-SL/AI-ML-DS-Learning-Hub) | A definitive zero-to-career-ready roadmap for DS / ML / AI engineers |
-| [Python-100-Days](https://github.com/Viraj97-SL/Python-100-Days) | 100-day Python challenge (fork) |
-| [everything-claude-code](https://github.com/Viraj97-SL/everything-claude-code) | Agent-harness performance optimisation system (fork) |
+| [AI-ML-DS-Learning-Hub](https://github.com/Viraj97-SL/AI-ML-DS-Learning-Hub) | Definitive zero-to-career-ready roadmap for Data Science, ML Engineering, and AI Engineering — curated notebooks, exercises, and structured project prompts |
+| [Python-100-Days](https://github.com/Viraj97-SL/Python-100-Days) | 100-day Python challenge (fork) — progressing from syntax fundamentals to data structures, OOP, and automation |
+| [everything-claude-code](https://github.com/Viraj97-SL/everything-claude-code) | Agent-harness performance optimisation system (fork) — skills, instincts, memory, hooks, and research-first workflows for Claude Code |
 
 </details>
 
@@ -205,7 +238,7 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [Phantom-Trade](https://github.com/Viraj97-SL/Phantom-Trade) | Hackathon submission |
+| [Phantom-Trade](https://github.com/Viraj97-SL/Phantom-Trade) | **MongoDB Agentic Evolution Hackathon (London, May 2026)** — Dual-pipeline agentic system that detects fabricated supply-chain headlines before they reach risk models. ML forensics (TF-IDF, spread velocity, linguistic anomaly, source credibility), multi-source aggregation (GDELT · NewsAPI · RSS · X API v2 · Reddit), adversarial LLM debate (MAD-Sherlock), and a LangGraph Oracle generating bi-temporal commodity risk theses with a 3-layer MongoDB memory system for agent self-improvement |
 
 </details>
 
@@ -214,7 +247,7 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 | Repository | Description |
 |---|---|
-| [Portfolio](https://github.com/Viraj97-SL/Portfolio) | Personal website built with React.js |
+| [Portfolio](https://github.com/Viraj97-SL/Portfolio) | Personal portfolio website built with React.js — showcasing projects, skills, and experience |
 
 </details>
 
@@ -235,31 +268,29 @@ That cross-domain experience shapes how I build: I treat ML systems the way I on
 
 ---
 
-<!-- =========================== JOURNEY / HOOK =========================== -->
+<!-- =========================== HOW I BUILD =========================== -->
 
-## 🧠 The Journey: Supply Chain → AI / ML
+## 🧠 How I Build
 
-In supply chain, I learned that **a model that doesn't reach the warehouse on time is worthless**. That mindset carries over: I care less about a +0.2% F1 score in a notebook and more about whether the system is **observable, reproducible, and recoverable** in production.
+I care less about a +0.2% F1 score in a notebook and more about whether the system is **observable, reproducible, and recoverable** in production.
 
-The parallels run surprisingly deep:
+That means:
+- **Evaluation-first** — agents get evals before they get features
+- **Memory-aware** — systems that improve across runs, not just across epochs
+- **Production-honest** — latency budgets, drift monitoring, and human-in-the-loop gates built in from the start, not bolted on after
 
-- **Demand forecasting** ↔️ time-series ML
-- **Inventory optimisation under uncertainty** ↔️ probabilistic modelling and RL
-- **Bullwhip effect & feedback loops** ↔️ data drift and concept drift in deployed models
-- **SLA-driven logistics** ↔️ latency budgets and SLOs for ML inference
-
-If you're hiring for a role where the ML system *has to actually run*, that's where I do my best work.
+If you're hiring for a role where the AI system *has to actually run*, that's where I do my best work.
 
 ---
 
-<!-- ============================ CONTACT ================================= -->
+<!-- ============================ CONTACT ================================- -->
 
 ## 🤝 Let's Connect
 
-I'm actively looking for **Data Scientist / ML Engineer / AI Engineer** opportunities in the UK, and I'm always happy to chat about agentic AI, MLOps, or career transitions into data.
+I'm actively looking for **AI Engineer / ML Engineer / LLM Systems Engineer** opportunities in the UK, and I'm always happy to chat about agentic AI, LLM evaluation, or multi-agent architecture.
 
-- 💼 **LinkedIn:** [linkedin.com/in/YOUR-LINKEDIN-HANDLE](https://www.linkedin.com/in/viraj97/)
+- 💼 **LinkedIn:** [linkedin.com/in/viraj97](https://www.linkedin.com/in/viraj97/)
 - 📬 **Email:** amanthavirajavb@gmail.com
-- 🌐 **Portfolio:** [YOUR-PORTFOLIO-URL.com](https://viraj-bulugahapitiya.vercel.app/)
+- 🌐 **Portfolio:** [viraj-bulugahapitiya.vercel.app](https://viraj-bulugahapitiya.vercel.app/)
 
 <sub>⭐ If any of these projects help you, a star is hugely appreciated — it helps others discover the work too.</sub>
