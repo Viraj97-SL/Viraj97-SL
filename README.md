@@ -33,7 +33,7 @@
 
 ## 🧭 About Me
 
-I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshire, UK)**, specialising in building **production-grade agentic AI systems** — from multi-agent LangGraph pipelines to full-stack LLM applications.
+I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshire, UK)**, specialising in building **production-grade agentic AI systems** - from multi-agent LangGraph pipelines to full-stack LLM applications.
 
 - 🏗️ Currently building: **multi-agent orchestration systems**, RAG pipelines, LLM-powered applications, and MLOps infrastructure with LangGraph, FastAPI, MongoDB, and Docker
 - 🔍 Focus areas: **Agentic AI · Multi-Agent Systems · RAG & Semantic Caching · LLM Evaluation · MLOps**
@@ -129,10 +129,10 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 
 ## 🌟 Flagship Projects
 
-> The work I'm proudest of — production-grade systems spanning agentic AI, full-stack engineering, and applied ML.
+> The work I'm proudest of - production-grade systems spanning agentic AI, full-stack engineering, and applied ML.
 
-### 🏗️ MarketForge AI — *Career-intelligence platform for the UK job market*
-> A multi-service AI system: 9 LangGraph agents, ML drift monitoring (MLflow), Airflow ETL pipelines, GDPR-compliant CV parsing, and a TypeScript/React frontend — built end-to-end as a production platform.
+### 🏗️ MarketForge AI - *Career-intelligence platform for the UK job market*
+> A multi-service AI system: 9 LangGraph agents, ML drift monitoring (MLflow), Airflow ETL pipelines, GDPR-compliant CV parsing, and a TypeScript/React frontend - built end-to-end as a production platform. **[🌐 marketforge.digital](https://www.marketforge.digital/)**
 
 | Service | Repo | Stack |
 |---|---|---|
@@ -140,19 +140,19 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 | ⚙️ FastAPI backend & worker | [`marketforge-backend`](https://github.com/Viraj97-SL/marketforge-backend) | FastAPI · APScheduler · PostgreSQL · Redis · Docker |
 | 🎨 Frontend | [`marketforge-frontend`](https://github.com/Viraj97-SL/marketforge-frontend) | TypeScript · React |
 
-### 👻 Phantom Trade — *Disinformation detection for commodity markets*
-> **MongoDB Agentic Evolution Hackathon — London, May 2026.** Fake signals move real markets. Phantom Trade is a dual-pipeline autonomous agent system that detects fabricated supply-chain headlines *before* they reach risk models — combining a 5-scorer ML forensics engine (TF-IDF, spread velocity, linguistic anomaly, source credibility, template matching), multi-source news aggregation (GDELT, NewsAPI, RSS, X API v2, Reddit, Wayback CDX), and adversarial LLM debate (MAD-Sherlock: PRO-AUTHENTIC vs PRO-FABRICATED agents). A LangGraph Oracle (PLAN→ACT→OBSERVE→REACT) then generates bi-temporal commodity risk theses for 4 materials, with a 3-layer MongoDB memory system (short-term TTL, long-term Voyage AI vectors, reasoning bank) enabling agents to self-improve across runs.
+### 👻 Phantom Trade - *Disinformation detection for commodity markets*
+> **MongoDB Agentic Evolution Hackathon - London, May 2026.** Fake signals move real markets. Phantom Trade is a dual-pipeline autonomous agent system that detects fabricated supply-chain headlines *before* they reach risk models - combining a 5-scorer ML forensics engine (TF-IDF, spread velocity, linguistic anomaly, source credibility, template matching), multi-source news aggregation (GDELT, NewsAPI, RSS, X API v2, Reddit, Wayback CDX), and adversarial LLM debate (MAD-Sherlock: PRO-AUTHENTIC vs PRO-FABRICATED agents). A LangGraph Oracle (PLAN→ACT→OBSERVE→REACT) then generates bi-temporal commodity risk theses for 4 materials, with a 3-layer MongoDB memory system (short-term TTL, long-term Voyage AI vectors, reasoning bank) enabling agents to self-improve across runs.
 > 🔗 [`Phantom-Trade`](https://github.com/Viraj97-SL/Phantom-Trade)
 
-### 🕵️ JobFinder — *Autonomous multi-agent job-hunting pipeline*
-> Discovers, evaluates, and prepares **personalised applications** for AI Engineering, ML Engineering, and Data Science roles across the UK — autonomously, end to end.
+### 🕵️ JobFinder - *Autonomous multi-agent job-hunting pipeline*
+> Discovers, evaluates, and prepares **personalised applications** for AI Engineering, ML Engineering, and Data Science roles across the UK - autonomously, end to end.
 > 🔗 [`JobFinder`](https://github.com/Viraj97-SL/JobFinder)
 
-### 🏏 CricOracle 2026 — *T20 World Cup prediction platform*
+### 🏏 CricOracle 2026 - *T20 World Cup prediction platform*
 > Match outcomes, score forecasts, and squad optimisation using **ensemble ML, LSTM, and genetic algorithms** — ~72% match-outcome accuracy.
 > 🔗 [`CricOracle2026`](https://github.com/Viraj97-SL/CricOracle2026)
 
-### 📰 AI News Analyzer — *Autonomous research & content agent*
+### 📰 AI News Analyzer - *Autonomous research & content agent*
 > Multi-agent pipeline that gathers news and research papers, evaluates relevance, synthesises analysis, and auto-generates email digests or LinkedIn posts with **AI-generated images**.
 > 🔗 [`AI-News-Analyzer`](https://github.com/Viraj97-SL/AI-News-Analyzer)
 
@@ -165,30 +165,30 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 <details open>
 <summary><h3>🤖 AI Agents & Agentic Systems</h3></summary>
 
-| Repository | Description |
-|---|---|
-| [AI-News-Analyzer](https://github.com/Viraj97-SL/AI-News-Analyzer) | Multi-agent pipeline that scrapes news & research papers, evaluates relevance, synthesises analysis, and auto-generates email digests or LinkedIn posts with AI-generated images |
-| [JobFinder](https://github.com/Viraj97-SL/JobFinder) | Autonomous 5-agent pipeline that discovers UK job postings, scores role-fit against a CV, filters by salary/location, and drafts tailored cover letters — fully hands-off |
-| [Reposentinel](https://github.com/Viraj97-SL/Reposentinel) | LLM-powered agents that audit AI/ML repositories, auto-generate missing READMEs, update changelogs, and flag stale documentation |
-| [apparel-agent-backend](https://github.com/Viraj97-SL/apparel-agent-backend) | FastAPI backend powering a multi-turn agentic chatbot for a clothing store — handles product search, personalised recommendations, and order queries |
-| [Multi-Agent-Apparel-Chatbot](https://github.com/Viraj97-SL/Multi-Agent-Apparel-Chatbot) | Orchestrated multi-agent retail chatbot with specialist sub-agents for product discovery, size guidance, and checkout support |
-| [VisionAId](https://github.com/Viraj97-SL/VisionAId) | Computer-vision AI agent that interprets visual input and provides real-time contextual assistance — built with OpenCV and LLM integration |
-| [Sath-Chakra-AI](https://github.com/Viraj97-SL/Sath-Chakra-AI) | Conversational AI life coach built on the Wheel of Life framework — scores 7 life domains and generates personalised growth plans |
+| Repository | Live | Description |
+|---|---|---|
+| [AI-News-Analyzer](https://github.com/Viraj97-SL/AI-News-Analyzer) | — | Multi-agent pipeline that scrapes news & research papers, evaluates relevance, synthesises analysis, and auto-generates email digests or LinkedIn posts with AI-generated images |
+| [JobFinder](https://github.com/Viraj97-SL/JobFinder) | — | Autonomous 5-agent pipeline that discovers UK job postings, scores role-fit against a CV, filters by salary/location, and drafts tailored cover letters — fully hands-off |
+| [Reposentinel](https://github.com/Viraj97-SL/Reposentinel) | — | LLM-powered agents that audit AI/ML repositories, auto-generate missing READMEs, update changelogs, and flag stale documentation |
+| [apparel-agent-backend](https://github.com/Viraj97-SL/apparel-agent-backend) | [🌐 Live demo](https://apparel-agent-frontend.vercel.app/) | FastAPI backend powering a multi-turn agentic chatbot for a clothing store — handles product search, personalised recommendations, and order queries |
+| [Multi-Agent-Apparel-Chatbot](https://github.com/Viraj97-SL/Multi-Agent-Apparel-Chatbot) | [🌐 Live demo](https://apparel-agent-frontend.vercel.app/) | Orchestrated multi-agent retail chatbot with specialist sub-agents for product discovery, size guidance, and checkout support |
+| [VisionAId](https://github.com/Viraj97-SL/VisionAId) | — | Computer-vision AI agent that interprets visual input and provides real-time contextual assistance — built with OpenCV and LLM integration |
+| [Sath-Chakra-AI](https://github.com/Viraj97-SL/Sath-Chakra-AI) | [🌐 Live demo](https://sath-chakra-ai.vercel.app/) | Conversational AI life coach built on the Wheel of Life framework — scores 7 life domains and generates personalised growth plans |
 
 </details>
 
-<details>
+<details open>
 <summary><h3>🏭 Production AI / ML Systems</h3></summary>
 
-| Repository | Description |
-|---|---|
-| [marketforge-ai](https://github.com/Viraj97-SL/marketforge-ai) | Core intelligence engine: 9 specialised LangGraph agents, ML drift monitoring with MLflow, Airflow ETL pipelines, and GDPR-compliant CV parser for the UK job market |
-| [marketforge-backend](https://github.com/Viraj97-SL/marketforge-backend) | Production FastAPI backend with APScheduler worker, LangGraph pipeline execution, market-data API integrations, Redis caching, PostgreSQL, and Docker deployment |
-| [marketforge-frontend](https://github.com/Viraj97-SL/marketforge-frontend) | TypeScript/React frontend — job market dashboard, CV upload & analysis, role-match scores, and real-time agent status |
+| Repository | Live | Description |
+|---|---|---|
+| [marketforge-ai](https://github.com/Viraj97-SL/marketforge-ai) | [🌐 marketforge.digital](https://www.marketforge.digital/) | Core intelligence engine: 9 specialised LangGraph agents, ML drift monitoring with MLflow, Airflow ETL pipelines, and GDPR-compliant CV parser for the UK job market |
+| [marketforge-backend](https://github.com/Viraj97-SL/marketforge-backend) | [🌐 marketforge.digital](https://www.marketforge.digital/) | Production FastAPI backend with APScheduler worker, LangGraph pipeline execution, market-data API integrations, Redis caching, PostgreSQL, and Docker deployment |
+| [marketforge-frontend](https://github.com/Viraj97-SL/marketforge-frontend) | [🌐 marketforge.digital](https://www.marketforge.digital/) | TypeScript/React frontend — job market dashboard, CV upload & analysis, role-match scores, and real-time agent status |
 
 </details>
 
-<details>
+<details open>
 <summary><h3>📊 Machine Learning & Data Science</h3></summary>
 
 | Repository | Description |
@@ -203,7 +203,7 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 
 </details>
 
-<details>
+<details open>
 <summary><h3>🔬 Research</h3></summary>
 
 | Repository | Description |
@@ -212,7 +212,7 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 
 </details>
 
-<details>
+<details open>
 <summary><h3>🎓 MSc in Data Science — Coursework</h3></summary>
 
 | Repository | Description |
@@ -222,7 +222,7 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 
 </details>
 
-<details>
+<details open>
 <summary><h3>📚 Learning Hubs & Roadmaps</h3></summary>
 
 | Repository | Description |
@@ -233,7 +233,7 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 
 </details>
 
-<details>
+<details open>
 <summary><h3>🏆 Hackathons</h3></summary>
 
 | Repository | Description |
@@ -242,7 +242,7 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 
 </details>
 
-<details>
+<details open>
 <summary><h3>🌐 Personal</h3></summary>
 
 | Repository | Description |
