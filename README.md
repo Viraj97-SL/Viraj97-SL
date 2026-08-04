@@ -140,6 +140,15 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 | ⚙️ FastAPI backend & worker | [`marketforge-backend`](https://github.com/Viraj97-SL/marketforge-backend) | FastAPI · APScheduler · PostgreSQL · Redis · Docker |
 | 🎨 Frontend | [`marketforge-frontend`](https://github.com/Viraj97-SL/marketforge-frontend) | TypeScript · React |
 
+### 🌍 MassifyX - *AI-native supply chain disruption intelligence (Sweden)*
+> Procurement and supply chain operations for mid-market companies - an EU-based engagement point in Sweden paired with senior-led delivery from Sri Lanka. Three decoupled services: a live site with a real-time disruption monitor, an intelligence pipeline that turns the raw GDELT global-events feed into classified, scored disruptions with AIS ship-tracking, and a LangGraph deep-agent "war room" that investigates a single incident end-to-end into a cited impact briefing.
+
+| Service | Repo | Stack |
+|---|---|---|
+| 🌐 Site | [`MassifyX_Global`](https://github.com/Viraj97-SL/MassifyX_Global) | Node.js |
+| 📡 Intelligence Service (MIS) | [`massifyx-intelligence`](https://github.com/Viraj97-SL/massifyx-intelligence) | JavaScript · GDELT · AIS · LLM enrichment |
+| 🕵️ War Room | [`massifyx-warroom`](https://github.com/Viraj97-SL/massifyx-warroom) *(private)* | Python · LangGraph deep agents |
+
 ### 👻 Phantom Trade - *Disinformation detection for commodity markets*
 > **MongoDB Agentic Evolution Hackathon - London, May 2026.** Fake signals move real markets. Phantom Trade is a dual-pipeline autonomous agent system that detects fabricated supply-chain headlines *before* they reach risk models - combining a 5-scorer ML forensics engine (TF-IDF, spread velocity, linguistic anomaly, source credibility, template matching), multi-source news aggregation (GDELT, NewsAPI, RSS, X API v2, Reddit, Wayback CDX), and adversarial LLM debate (MAD-Sherlock: PRO-AUTHENTIC vs PRO-FABRICATED agents). A LangGraph Oracle (PLAN→ACT→OBSERVE→REACT) then generates bi-temporal commodity risk theses for 4 materials, with a 3-layer MongoDB memory system (short-term TTL, long-term Voyage AI vectors, reasoning bank) enabling agents to self-improve across runs.
 > 🔗 [`Phantom-Trade`](https://github.com/Viraj97-SL/Phantom-Trade)
@@ -239,6 +248,9 @@ I'm an **AI Engineer** with an **MSc in Data Science (University of Hertfordshir
 | Repository | Description |
 |---|---|
 | [Phantom-Trade](https://github.com/Viraj97-SL/Phantom-Trade) | **MongoDB Agentic Evolution Hackathon (London, May 2026)** — Dual-pipeline agentic system that detects fabricated supply-chain headlines before they reach risk models. ML forensics (TF-IDF, spread velocity, linguistic anomaly, source credibility), multi-source aggregation (GDELT · NewsAPI · RSS · X API v2 · Reddit), adversarial LLM debate (MAD-Sherlock), and a LangGraph Oracle generating bi-temporal commodity risk theses with a 3-layer MongoDB memory system for agent self-improvement |
+| [ScopeGuard_Cursor-Hackathon-2026](https://github.com/Viraj97-SL/ScopeGuard_Cursor-Hackathon-2026) | **Cursor Hackathon (London, 2026)** — ScopeGuard, built during Cursor's London hackathon |
+| [mmai26-hackathon](https://github.com/Viraj97-SL/mmai26-hackathon) | **MultimodalAI'26 Hackathon: Prove It** — building evidence for trustworthy multimodal AI deployment |
+| [UKOMAIN26_Hackathon_Clinical](https://github.com/Viraj97-SL/UKOMAIN26_Hackathon_Clinical) | **UKOMAIN 2026 Hackathon** — clinical AI track |
 
 </details>
 
