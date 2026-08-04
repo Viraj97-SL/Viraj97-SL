@@ -6,13 +6,9 @@
 
 <!-- ============================== HEADER ================================ -->
 
-<h1 align="center">
-  Hi, I'm Viraj 👋
-</h1>
-
-<h3 align="center">
-  AI Engineer · Agentic Systems · LLM Applications · MLOps
-</h3>
+<p align="center">
+  <img src="assets/banner.svg" alt="Viraj — AI Engineer · Agentic Systems · MLOps" width="100%"/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/viraj97/">
