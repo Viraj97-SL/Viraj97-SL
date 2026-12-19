@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="52" viewBox="0 0 830 52" role="img" aria-label="Let's Connect">
+<title>Let's Connect</title>
+<style>@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="829" height="51" rx="8" fill="#0b1322" stroke="#2a3b61"/>
+<rect x=".5" y=".5" width="4" height="51" rx="2" fill="#5ccfe6"/>
+<g font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace">
+<text x="22" y="33" font-size="19" font-weight="700" fill="#5ccfe6">$</text>
+<text x="44" y="33" font-size="19" font-weight="600" fill="#e8eef9">ping viraj</text>
+<text x="808" y="31" text-anchor="end" font-size="13" font-weight="600" letter-spacing="2.2" fill="#9aabc9"><tspan fill="#ffb54d">09</tspan>  LET'S CONNECT</text>
+</g>
+</svg>

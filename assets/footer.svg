@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="84" viewBox="0 0 830 84" role="img" aria-label="Closing prompt: thanks for reading">
+<title>Closing prompt: thanks for reading</title>
+<style>.b{animation:blink 1.1s steps(1,end) infinite}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<rect x=".5" y=".5" width="829" height="83" rx="8" fill="#0b1322" stroke="#2a3b61"/>
+<g font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18">
+<text x="22" y="34" font-weight="700" fill="#5ccfe6">$</text>
+<text x="44" y="34" fill="#e8eef9">echo "thanks for reading"</text>
+<text x="808" y="34" text-anchor="end" font-size="13" letter-spacing="2.2" fill="#9aabc9">END OF FILE</text>
+<text x="22" y="64" font-weight="700" fill="#5ccfe6">$</text>
+<rect class="b" x="44" y="48" width="10" height="20" fill="#ffb54d"/>
+</g>
+</svg>

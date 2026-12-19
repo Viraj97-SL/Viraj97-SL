@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="252" viewBox="0 0 1140 252" role="img" aria-label="Odyssean + Westwatch: Open-source UK AI/ML job-market engine and Westwatch, its weekly snapshot. Policy-checked sourcing, MinHash de-duplication, honest statistics, about 1,400 automated tests.">
+<title>Odyssean + Westwatch: Open-source UK AI/ML job-market engine and Westwatch, its weekly snapshot. Policy-checked sourcing, MinHash de-duplication, honest statistics, about 1,400 automated tests.</title>
+<style>.p{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="t2" x1="0" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#5ccfe6" stop-opacity=".9"/><stop offset=".55" stop-color="#5ccfe6" stop-opacity="0"/></linearGradient>
+<clipPath id="c2"><rect width="1140" height="252" rx="12"/></clipPath></defs>
+<rect x=".75" y=".75" width="1138.5" height="250.5" rx="11.5" fill="#0b1322" stroke="#2a3b61" stroke-width="1.5"/>
+<rect width="1140" height="3" fill="url(#t2)" clip-path="url(#c2)"/>
+<circle cx="35" cy="43" r="6" fill="#5ccfe6"/>
+<text x="52" y="49" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" letter-spacing="1.2" fill="#5ccfe6">OPEN SOURCE · APACHE-2.0</text>
+<text x="1112" y="49" text-anchor="end" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#64779c"><tspan fill="#ffb54d">github.com/Viraj97-SL/odyssean</tspan>   02/12</text>
+<text x="27" y="104" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" fill="#e8eef9">Odyssean + Westwatch</text>
+<g font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="20">
+<text x="28" y="140" fill="#c6d2e8">Open-source UK AI/ML job-market engine and Westwatch, its weekly snapshot.</text>
+<text x="28" y="168" fill="#9aabc9">Policy-checked sourcing, MinHash de-duplication, honest statistics, about 1,400 automated tests.</text></g>
+<rect x="28" y="194" width="91" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="73.5" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Python</text>
+<rect x="129" y="194" width="136" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="197.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">SQLAlchemy</text>
+<rect x="275" y="194" width="102" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="326.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Alembic</text>
+<rect x="387" y="194" width="80" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="427.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Typer</text>
+<rect x="477" y="194" width="136" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="545.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">PostgreSQL</text>
+<rect x="623" y="194" width="147" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="696.5" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">strict mypy</text>
+<rect x="780" y="194" width="57" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="808.5" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">MCP</text>
+<rect x="847" y="194" width="102" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="898.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Railway</text>
+
+</svg>

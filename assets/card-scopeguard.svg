@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="236" viewBox="0 0 560 236" role="img" aria-label="ScopeGuard: Deny-by-default scope firewall for customer-facing LLMs. Status: hackathon · ai security.">
+<title>ScopeGuard: Deny-by-default scope firewall for customer-facing LLMs. Status: hackathon · ai security.</title>
+<style>.p{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="t9" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#5ccfe6" stop-opacity=".9"/><stop offset=".55" stop-color="#5ccfe6" stop-opacity="0"/></linearGradient>
+<clipPath id="c9"><rect width="560" height="236" rx="12"/></clipPath></defs>
+<rect x=".75" y=".75" width="558.5" height="234.5" rx="11.5" fill="#0b1322" stroke="#2a3b61" stroke-width="1.5"/>
+<rect width="560" height="3" fill="url(#t9)" clip-path="url(#c9)"/>
+<circle cx="31" cy="39" r="6" fill="#5ccfe6"/>
+<text x="48" y="45" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" letter-spacing="1.2" fill="#5ccfe6">HACKATHON · AI SECURITY</text>
+<text x="536" y="45" text-anchor="end" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#64779c">09/12</text>
+<text x="24" y="94" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="29" font-weight="700" fill="#e8eef9">ScopeGuard</text>
+<g font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="19" fill="#9aabc9"><text x="24" y="128">Deny-by-default scope firewall for</text><text x="24" y="154">customer-facing LLMs.</text></g>
+<rect x="24" y="180" width="214" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="131.0" y="202" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Info-flow control</text>
+<rect x="248" y="180" width="113" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="304.5" y="202" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Red-team</text>
+
+</svg>

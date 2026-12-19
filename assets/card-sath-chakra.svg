@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="252" viewBox="0 0 1140 252" role="img" aria-label="Sath-Chakra: Sinhala-first AI year-planning app for Sri Lanka. LangGraph reading and coach graphs, a cost-capped LLM gateway, evals in CI and full observability.">
+<title>Sath-Chakra: Sinhala-first AI year-planning app for Sri Lanka. LangGraph reading and coach graphs, a cost-capped LLM gateway, evals in CI and full observability.</title>
+<style>.p{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="t1" x1="0" y1="0" x2="1140" y2="0" gradientUnits="userSpaceOnUse">
+<stop offset="0" stop-color="#5ccfe6" stop-opacity=".9"/><stop offset=".55" stop-color="#5ccfe6" stop-opacity="0"/></linearGradient>
+<clipPath id="c1"><rect width="1140" height="252" rx="12"/></clipPath></defs>
+<rect x=".75" y=".75" width="1138.5" height="250.5" rx="11.5" fill="#0b1322" stroke="#2a3b61" stroke-width="1.5"/>
+<rect width="1140" height="3" fill="url(#t1)" clip-path="url(#c1)"/>
+<circle cx="35" cy="43" r="6" fill="#5ccfe6"/>
+<text x="52" y="49" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" font-weight="600" letter-spacing="1.2" fill="#5ccfe6">CONSUMER AI PRODUCT</text>
+<text x="1112" y="49" text-anchor="end" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#64779c"><tspan fill="#ffb54d">sathchakra.com</tspan>   01/12</text>
+<text x="27" y="104" font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="40" font-weight="800" fill="#e8eef9">Sath-Chakra</text>
+<g font-family="'Segoe UI',-apple-system,'Helvetica Neue',Arial,sans-serif" font-size="20">
+<text x="28" y="140" fill="#c6d2e8">Sinhala-first AI year-planning app for Sri Lanka.</text>
+<text x="28" y="168" fill="#9aabc9">LangGraph reading and coach graphs, a cost-capped LLM gateway, evals in CI and full observability.</text></g>
+<rect x="28" y="194" width="147" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="101.5" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Python 3.12</text>
+<rect x="185" y="194" width="102" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="236.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">FastAPI</text>
+<rect x="297" y="194" width="124" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="359.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">LangGraph</text>
+<rect x="431" y="194" width="136" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="499.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">PostgreSQL</text>
+<rect x="577" y="194" width="80" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="617.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Redis</text>
+<rect x="667" y="194" width="113" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="723.5" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Dramatiq</text>
+<rect x="790" y="194" width="102" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="841.0" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">Next.js</text>
+<rect x="902" y="194" width="169" height="32" rx="6" fill="#14213a" stroke="#2a3b61"/><text x="986.5" y="216" text-anchor="middle" font-family="'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace" font-size="18" fill="#c3d0e6">OpenTelemetry</text>
+
+</svg>
