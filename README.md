@@ -17,7 +17,7 @@
 <h2><img src="assets/h-about.svg" alt="About Me" width="100%"></h2>
 <p>I'm an <b>AI Engineer</b> with an <b>MSc in Data Science (University of Hertfordshire, UK)</b>. I design, build and operate <b>production agentic AI systems</b>: LangGraph agent graphs, evaluation harnesses, data pipelines and the full-stack products around them.</p>
 <ul>
-<li>💼 Now: <b>AI Developer at Disrupt Insight</b></li>
+<li>💼 Now: <b>AI Developer at Disrupt Insight</b> <img src="https://flagcdn.com/gb.svg" width="18" alt="UK"></li>
 <li>🏗️ Currently building: <b>Sath-Chakra</b> (a Sinhala-first AI year-planning app for Sri Lanka) and <b>Odyssean / Westwatch</b> (an open-source UK AI/ML job-market engine and its weekly snapshot)</li>
 <li>🔍 Focus areas: <b>Agentic AI · Multi-Agent Systems · LLM Evaluation and Groundedness · RAG · AI Security · Observability · MLOps</b></li>
 <li>🌱 Actively learning: judge calibration, prompt optimisation, agent memory architectures, vector-DB internals, distributed training</li>
